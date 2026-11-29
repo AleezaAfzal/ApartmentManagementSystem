@@ -1,8 +1,6 @@
 # Apartment Management System
 
-> 🚧 Work in Progress
-
-This project is an Apartment Management System built with .NET 8. It helps tenants and owners manage apartments efficiently. The system is still under development, adding extra functionalities and improving my programming and software development skills.
+An Apartment Management System built with **.NET 8**, **C#**, and **MS SQL**. Designed to streamline interactions between property owners, tenants, and prospective renters, this project served as a hands-on exercise in full-stack .NET development, role-based authentication, and relational database design—built with the assistance of AI tools to accelerate learning and development.
 
 ## Description
 This system allows tenants and owners to interact with apartment-related services.  
@@ -32,16 +30,10 @@ Add apartments for rent
 Issue bills 
 Owners can update tenants on ongoing complaint status 
 
-## Planned Features
-Allow tenants to access more services through the portal  
-Owners can add all services and generate automatic bills   
-Improve usability and functionality for both tenants and owners  
-
 ## Tech Stack
 .NET 8  
 C#  
 MS SQL 
 
 ## Notes
-This project is a learning experience, so updates may happen frequently.  
-Suggestions, and feedback are welcome! 😊
+Building this project was a great learning experience in structuring a multi-role web application, handling user approval workflows, managing relational data in SQL Server, and leveraging AI effectively throughout the development process. While I am not planning any further feature updates for this repository, feedback and suggestions are always welcome!
